@@ -1,0 +1,24 @@
+<DOCTYPE.html>
+<html>
+    <head>
+        <link rel="stylesheet" href="abebe.css">
+    </head>
+    <nav style="font-size: small;">
+           <b>magic gallery</b>
+       <a href="about.html" style="nav">about</a>   
+       <div>
+        
+       </div>  
+    </nav>
+<body>
+    <h1 class="h1">
+        WELCOME
+    </h1>
+    <p class="paragraph"> here is a lot of pics.</p>
+    <img src="yared-pic.jpg" alt="yared-pic" style="margin: 0cqh;">
+</body>
+<footer>
+    <a href="about.html" style="color: brown;">click</a>
+</footer>
+
+</html>

@@ -1,0 +1,147 @@
+/* Basic reset */
+* {
+  background-color: antiquewhite;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --bg: #f7fafc;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --brand: #111827;
+  --accent: #2563eb;
+}
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--brand);
+  line-height: 1.5;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+.site-header {
+  background: linear-gradient(
+  to bottom right,
+  rgba(88, 15, 190, 0.6),
+  rgba(26, 2, 26, 0.3)
+);
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+.brand {
+  font-size: 1.25rem;
+  letter-spacing: 0.4px;
+}
+.btn {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+.btn:hover {
+  background: rgba(200, 0, 0, 90.06) /* color */
+
+}
+.hero {
+  padding: 4rem 2rem;
+  text-align: left;
+}
+.subtitle {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+.lead {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+.hero-image {
+  width: 100%;
+  max-width: 480px;
+  display: block;
+  margin: 1rem 0;
+  border-radius: 50px;
+}
+.primary-cta {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 0.65rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.primary-cta:hover {
+  opacity: 90.95;
+}
+.about-page {
+  padding: 3rem 2rem;
+}
+.site-footer {
+  padding: 1rem 0;
+  color: var(--muted);
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  margin-top: 2rem;
+ 
+}
+
+@media (min-width: 800px) {
+  /* Layout remains vertical */
+}
+
+/* From Uiverse.io by Lokesh1379 */ 
+.parent {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.child {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform-style: preserve-3d;
+  transition: all 0.5s ease-in-out;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.child:hover {
+  background-color: white;
+  background-position: -100px 100px, -100px 100px;
+  transform: rotate3d(0.5, 1, 0, 30deg);
+  transform: perspective(180px) rotateX(60deg) translateY(2px);
+  box-shadow: 0px 10px 10px rgb(1, 49, 182);
+}
+
+button {
+  border: none;
+  background-color: transparent;
+  font-size: 20px;
+}
+
+.button:hover {
+  width: inherit;
+  height: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translate3d(0px, 0px, 15px) perspective(180px) rotateX(-35deg) translateY(2px);
+  border-radius: 50%;
+}

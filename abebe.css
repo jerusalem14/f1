@@ -1,0 +1,14 @@
+*{
+    background-color: rgb(117, 88, 88);   
+}
+.paragraph{
+    color: rgb(179, 151, 62);
+    text-decoration-color: azure;
+    text-decoration:underline;
+}
+.h1{
+    color: aquamarine;
+    text-decoration: wavy;
+    text-decoration-color: blanchedalmond;
+    text-size-adjust: var(#6b7280);
+}

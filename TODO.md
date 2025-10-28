@@ -1,0 +1,2 @@
+- [x] Remove display: flex from .hero in the media query to make layout vertical
+- [x] Remove invalid color: linear-gradient from .lead
